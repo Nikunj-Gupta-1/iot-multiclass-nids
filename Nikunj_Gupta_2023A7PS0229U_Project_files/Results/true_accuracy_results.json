@@ -1,0 +1,22 @@
+{
+  "overall_accuracy": 0.8194187582562747,
+  "test_size": 52990,
+  "per_class_f1": {
+    "Brute Force": 0.511779041429732,
+    "DDoS": 0.8922777417261518,
+    "DoS": 0.9817684594348223,
+    "Normal": 0.7506945975744211,
+    "Reconnaissance": 0.77436680532884,
+    "Spoofing": 0.7636866975323373,
+    "Web-based": 0.6671802773497689
+  },
+  "classes": [
+    "Brute Force",
+    "DDoS",
+    "DoS",
+    "Normal",
+    "Reconnaissance",
+    "Spoofing",
+    "Web-based"
+  ]
+}

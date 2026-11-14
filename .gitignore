@@ -1,0 +1,11 @@
+# Raw extracted dataset (789 MB) & generated consolidated CSV
+CIC-IoT-DIAD2024/
+consolidated_cic_dataset_multiclass.csv
+
+# OS, Python, & local env
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
